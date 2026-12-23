@@ -160,7 +160,7 @@ What SETU does **not** claim: that it guarantees a referral or a job (it opens t
 
 ## Team & Contributions
 
-This is the hackathon team repository: 17 commits from 6 GitHub accounts (NAMAN-VERMA-02: 11; five teammates: 1-2 each). NAMAN-VERMA-02 directed these features: the schema and security rules, auth, the journey form and PDF import, matching and the route map, the asks and bridge flow, pay it forward, the college dashboard, and the draft agent.
+This is the hackathon team repository, with commits from 6 GitHub accounts: NAMAN-VERMA-02 and five teammates. NAMAN-VERMA-02 directed these features: the schema and security rules, auth, the journey form and PDF import, matching and the route map, the asks and bridge flow, pay it forward, the college dashboard, and the draft agent.
 
 Built with Claude as a coding assistant; the team designed, directed and reviewed every feature.
 

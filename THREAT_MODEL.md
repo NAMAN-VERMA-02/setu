@@ -28,7 +28,7 @@ What SETU promises: **the hub never holds a name, email or phone.** Colleges kee
 - **Pseudonymous IDs are still personal data** under India's DPDP Act, which is why the UI says "0 identifying fields" and never "0 personal fields".
 - **Hub compromise** exposes the routing graph (who is connected to whom, by pid) and the join and consent events, though not names.
 - **Node compromise** exposes that college's people. There is no encryption at rest on the SQLite file.
-- **Rate limiting** exists only on the node's join endpoint, not on the other node or hub routes.
+- **Rate limiting** covers the node's public write endpoints (join, asks, notes), not its reads or the hub routes.
 - **Secret rotation** is manual: changing a node secret changes every pid it minted.
 - **Demo sessions**: story personas are picked from a menu with no login. Production would need real node-side sign-in.
 - **The probe is run by hand** against a deployment; it is not in CI.
